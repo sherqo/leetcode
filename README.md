@@ -68,8 +68,8 @@ Ordered by topic, easy → medium within each topic (I don't recommend spend tim
 
 ## 7. Bit Manipulation
 
-- [ ] [Single Number](https://leetcode.com/problems/single-number/) — Easy
-- [ ] [Counting Bits](https://leetcode.com/problems/counting-bits/) — Easy
+- [x] [Single Number](https://leetcode.com/problems/single-number/) — Easy
+- [x] [Counting Bits](https://leetcode.com/problems/counting-bits/) — Easy
 
 ## 8. Dynamic Programming
 
