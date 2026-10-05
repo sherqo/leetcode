@@ -73,7 +73,7 @@ Ordered by topic, easy → medium within each topic (I don't recommend spend tim
 
 ## 8. Dynamic Programming
 
-- [ ] [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) — Easy
+- [x] [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) — Easy
 - [ ] [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) — Easy
 - [ ] [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) — Medium
 - [ ] [Coin Change](https://leetcode.com/problems/coin-change/) — Medium
