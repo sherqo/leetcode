@@ -74,8 +74,7 @@ Ordered by topic, easy → medium within each topic (I don't recommend spend tim
 ## 8. Dynamic Programming
 
 - [x] [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) — Easy
-- [ ] [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) — Easy
-- [ ] [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) — Medium
+- [x] [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) — Medium
 - [ ] [Coin Change](https://leetcode.com/problems/coin-change/) — Medium
 
 ## 9. Backtracking
@@ -160,5 +159,9 @@ Ordered by topic, easy → medium within each topic (I don't recommend spend tim
 - [ ] [Number of Islands](https://leetcode.com/problems/number-of-islands/) — Medium
 - [ ] [Clone Graph](https://leetcode.com/problems/clone-graph/) — Medium
 - [ ] [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) — Medium
+
+## 16. Prefix Sum
+
+- [x] [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) — Easy
 
 ---
