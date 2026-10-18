@@ -91,8 +91,8 @@ Ordered by topic, easy → medium within each topic (I don't recommend spend tim
 
 ## 10. Linked Lists
 
-- [ ] [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) — Easy
-- [ ] [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) — Easy
+- [x] [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) — Easy
+- [x] [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) — Easy
 - [ ] [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) — Easy
 - [ ] [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) — Easy
 - [ ] [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) — Easy
