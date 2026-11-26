@@ -96,7 +96,7 @@ Ordered by topic, easy → medium within each topic (I don't recommend spend tim
 - [x] [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) — Easy
 - [x] [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) — Easy
 - [x] [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) — Easy
-- [ ] [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) — Easy
+- [x] [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) — Easy
 - [ ] [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) — Medium
 - [ ] [Reorder List](https://leetcode.com/problems/reorder-list/) — Medium
 - [ ] [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) — Medium
